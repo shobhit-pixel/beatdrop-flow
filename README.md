@@ -4,7 +4,7 @@ Beatdrop Flow turns an audio file into a continuous, beat-synced 3D marble film.
 
 ## Open the studio
 
-[Open the studio](https://shobhit-pixel.github.io/beatdrop-flow/) in Chrome or Edge. To develop locally, extract [the full source project](./Beatdrop-Flow-Source.zip), open its `beatdrop-flow` folder, and run the following with Node.js 22.12 or newer.
+Open the standalone `Beatdrop-Flow.html` review file in Chrome or Edge. The source project can also be run through Vite with Node.js 22.12 or newer.
 
 ```sh
 npm ci
